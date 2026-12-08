@@ -39,8 +39,8 @@ const ownPhotos: Photo[] = [
   },
   {
     src: capotImg,
-    caption: "Contrôle sous le capot",
-    alt: "Peugeot blanche capot ouvert pendant une intervention",
+    caption: "Diagnostic FAP",
+    alt: "Diagnostic FAP Optimeca sur une Peugeot 208, capot ouvert",
   },
   {
     src: bancImg,

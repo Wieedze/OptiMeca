@@ -40,7 +40,7 @@ export const servicePages: CityPage[] = [
     intro: [
       "L'E85 (superéthanol) coûte nettement moins cher que le sans-plomb à la pompe. Optimeca adapte la cartographie de votre calculateur pour que votre moteur essence fonctionne correctement à l'E85, sans boîtier additionnel.",
       "L'intervention se déroule chez vous : test de compatibilité du véhicule, lecture du fichier d'origine, cartographie E85 dédiée, flash du calculateur, réglages fins puis essai routier. Votre véhicule reste compatible avec le sans-plomb.",
-      "Tarif : 350 €. Le diagnostic complet est offert. Le fichier d'origine est conservé, avec retour à l'origine possible à tout moment.",
+      "Tarif : 350 €. Le fichier d'origine est conservé, avec retour à l'origine possible à tout moment.",
     ],
     communesTitle: "Conversion E85 à domicile dans ces secteurs",
     communes: zonesCommunes,
@@ -48,7 +48,7 @@ export const servicePages: CityPage[] = [
     faq: [
       {
         q: "Combien coûte une conversion E85 ?",
-        a: "La conversion E85 par reprogrammation coûte 350 €, déplacement à domicile compris dans la zone d'intervention (Tarn, Tarn-et-Garonne, Haute-Garonne). Le diagnostic est offert.",
+        a: "La conversion E85 par reprogrammation coûte 350 €, déplacement à domicile compris dans la zone d'intervention (Tarn, Tarn-et-Garonne, Haute-Garonne).",
       },
       {
         q: "Mon véhicule est-il compatible E85 ?",
@@ -75,7 +75,7 @@ export const servicePages: CityPage[] = [
     intro: [
       "Le Stage 1 est une reprogrammation sans modification mécanique. Le fichier du calculateur est optimisé pour votre moteur : gain significatif de puissance et de couple, meilleures reprises, moteur d'origine.",
       "Le Stage 2 va plus loin et demande des pièces adaptées (admission, échappement…). Optimeca vérifie d'abord le matériel installé, puis réalise une optimisation avancée et une calibration complète, suivies d'un test dynamique.",
-      "Dans les deux cas, l'intervention commence par un diagnostic complet (offert) et la sauvegarde du fichier d'origine. Tarif sur devis selon le véhicule : voitures, utilitaires, poids lourds et tracteurs.",
+      "Dans les deux cas, l'intervention commence par un diagnostic complet et la sauvegarde du fichier d'origine. Tarif sur devis selon le véhicule : voitures, utilitaires, poids lourds et tracteurs.",
     ],
     communesTitle: "Stage 1 et Stage 2 à domicile dans ces secteurs",
     communes: zonesCommunes,

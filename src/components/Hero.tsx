@@ -141,7 +141,7 @@ const Hero = ({
           </li>
           <li className="py-4 pr-4 lg:px-4 border-t lg:border-t-0 border-r border-line flex items-center gap-2 text-muted">
             <Wrench className="w-4 h-4 text-electric shrink-0" aria-hidden="true" />
-            <span>Diagnostic offert pour toute prestation</span>
+            <span>Devis gratuit</span>
           </li>
           <li className="py-4 px-4 border-t lg:border-t-0 border-line">
             <a href={PHONE_HREF} className="flex items-center gap-2 text-fg hover:text-electric transition-colors">

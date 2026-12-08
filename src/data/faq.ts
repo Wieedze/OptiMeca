@@ -19,7 +19,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "Le diagnostic est-il payant ?",
-    a: "Le diagnostic complet coûte 60 €. Il est offert pour toute prestation réalisée chez Optimeca.",
+    a: "Le diagnostic complet coûte 60 €.",
   },
   {
     q: "Peut-on revenir à la cartographie d'origine ?",

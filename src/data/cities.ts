@@ -39,7 +39,7 @@ export const cityPages: CityPage[] = [
     introTitle: "Votre reprog à Toulouse, sans bouger de chez vous",
     intro: [
       "Optimeca se déplace à domicile ou sur votre lieu de travail à Toulouse et dans toute l'agglomération toulousaine. La reprogrammation est réalisée sur place, avec un matériel professionnel : vous n'avez pas à immobiliser votre véhicule dans un garage.",
-      "Chaque intervention commence par un diagnostic complet du véhicule (offert pour toute prestation) et une lecture du fichier d'origine du calculateur. La cartographie est ensuite optimisée pour votre moteur : Stage 1 sans modification mécanique, Stage 2 avec pièces adaptées, ou conversion E85 pour réduire votre budget carburant.",
+      "Chaque intervention commence par un diagnostic complet du véhicule et une lecture du fichier d'origine du calculateur. La cartographie est ensuite optimisée pour votre moteur : Stage 1 sans modification mécanique, Stage 2 avec pièces adaptées, ou conversion E85 pour réduire votre budget carburant.",
       "Voitures, utilitaires, poids lourds et tracteurs, essence et diesel. Le fichier d'origine est conservé, avec retour à la cartographie d'origine possible à tout moment.",
     ],
     communesTitle: "Secteurs desservis à domicile en Haute-Garonne",
@@ -66,7 +66,7 @@ export const cityPages: CityPage[] = [
       },
       {
         q: "Combien coûte une reprogrammation à Toulouse chez Optimeca ?",
-        a: "Le Stage 1 et le Stage 2 sont sur devis selon le véhicule. Conversion E85 : 350 €. Solution FAP/EGR : 150 €. Solution AdBlue : 250 €. Diagnostic complet à 60 €, offert pour toute prestation.",
+        a: "Le Stage 1 et le Stage 2 sont sur devis selon le véhicule. Conversion E85 : 350 €. Solution FAP/EGR : 150 €. Solution AdBlue : 250 €. Diagnostic complet : 60 €.",
       },
       {
         q: "Comment préparer l'intervention ?",
@@ -86,7 +86,7 @@ export const cityPages: CityPage[] = [
     introTitle: "Le spécialiste reprog du Tarn qui vient à vous",
     intro: [
       "Basé à Rabastens (81800), Optimeca intervient à domicile, au travail ou à la ferme dans tout le Tarn : Gaillac, Lavaur, Lisle-sur-Tarn, Saint-Sulpice-la-Pointe, Graulhet, Albi, et jusqu'au Tarn-et-Garonne.",
-      "Optimeca propose la reprogrammation Stage 1 et Stage 2, la conversion E85 (bioéthanol), les solutions FAP, EGR et AdBlue, ainsi que la désactivation d'anti-démarrage. Chaque intervention démarre par un diagnostic complet, offert pour toute prestation.",
+      "Optimeca propose la reprogrammation Stage 1 et Stage 2, la conversion E85 (bioéthanol), les solutions FAP, EGR et AdBlue, ainsi que la désactivation d'anti-démarrage. Chaque intervention démarre par un diagnostic complet.",
       "Territoire agricole oblige, Optimeca reprogramme aussi tracteurs, engins agricoles et poids lourds directement sur place, avec une cartographie pensée pour l'usage intensif : couple amélioré et consommation réduite.",
     ],
     communesTitle: "Secteurs desservis à domicile dans le Tarn et le Tarn-et-Garonne",
