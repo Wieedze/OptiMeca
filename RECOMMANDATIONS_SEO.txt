@@ -134,7 +134,7 @@ MOIS 3-6 (3-6 MOIS)
    ⚠️ IMPORTANT - NAP Consistency (mêmes infos partout) :
    • Name : Optimeca
    • Address : 4 place de la matte, 81800 Rabastens
-   • Phone : 06 80 40 79 88
+   • Phone : 06 89 40 79 88
    • Website : https://optimeca.org
 
    Impact SEO :
@@ -150,10 +150,10 @@ MOIS 3-6 (3-6 MOIS)
    Checklist complète (vérifie que tout est fait) :
    ✅ Nom : Optimeca
    ✅ Adresse : 4 place de la matte, 81800 Rabastens
-   ✅ Téléphone : 06 80 40 79 88
+   ✅ Téléphone : 06 89 40 79 88
    ✅ Site web : https://optimeca.org
    ✅ Catégorie : "Atelier de réparation automobile"
-   ✅ Horaires : Lun-Ven 9h-18h, Sam 9h-12h
+   ✅ Horaires : Lun-Sam 9h-12h / 13h-18h
 
    À COMPLÉTER SI PAS FAIT :
    • Photos (au moins 10) :
@@ -377,7 +377,7 @@ MOIS 6
 
 Site web : https://optimeca.org
 Email : Optimeca31@hotmail.com
-Téléphone : 06 80 40 79 88
+Téléphone : 06 89 40 79 88
 Adresse : 4 place de la matte, 81800 Rabastens
 
 Google Search Console : https://search.google.com/search-console

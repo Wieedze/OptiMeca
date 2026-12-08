@@ -1,36 +1,96 @@
+import { BUSINESS, ADDRESS_DISPLAY, PHONE_HREF } from "@/data/business";
+import { cityPages } from "@/data/cities";
+import { servicePages } from "@/data/servicePages";
+import { Wordmark } from "@/components/Header";
+
+const sectionLinks = [
+  { name: "Accueil", href: "/#hero" },
+  { name: "Services", href: "/#services" },
+  { name: "Avantages", href: "/#avantages" },
+  { name: "Expertise", href: "/#expertise" },
+  { name: "FAQ", href: "/#faq" },
+  { name: "Contact", href: "/#contact" },
+];
+
+const linkCls = "text-muted hover:text-fg transition-colors";
+
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-primary/20 py-12 bg-navy-dark relative overflow-hidden">
-      {/* Circuit pattern background */}
-      <div className="absolute inset-0 bg-circuit-pattern opacity-30" />
+    <footer className="bg-ink border-t border-line-strong pt-16 pb-10">
+      <div className="container mx-auto px-5">
+        <div className="grid gap-12 md:grid-cols-12 mb-16">
+          {/* Logo + NAP (identique partout : site, Google Business, annuaires) */}
+          <div className="md:col-span-4">
+            <a href="/" aria-label="Optimeca - accueil">
+              <Wordmark className="text-3xl" />
+            </a>
+            <address className="not-italic text-muted mt-5 space-y-1">
+              <p>Reprogrammation moteur</p>
+              <p>{ADDRESS_DISPLAY}</p>
+              <p>
+                <a href={PHONE_HREF} className="label text-lg text-fg hover:text-electric transition-colors">
+                  {BUSINESS.phoneDisplay}
+                </a>
+              </p>
+              <p>
+                <a href={`mailto:${BUSINESS.email}`} className={linkCls}>
+                  {BUSINESS.email}
+                </a>
+              </p>
+            </address>
+          </div>
 
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Logo */}
-          <a href="#" className="font-display tech-title text-3xl">
-            <span className="text-white">OPTI</span>
-            <span className="text-gradient-gold">MECA</span>
-          </a>
-
-          {/* Links */}
-          <nav className="flex flex-wrap justify-center gap-6">
-            {["Accueil", "Services", "Avantages", "Expertise", "Contact"].map((link) => (
-              <a
-                key={link}
-                href={`#${link.toLowerCase()}`}
-                className="text-sm text-gray-400 hover:text-electric transition-colors uppercase tracking-wide"
-              >
-                {link}
-              </a>
-            ))}
+          <nav aria-label="Navigation du site" className="md:col-span-2">
+            <p className="label text-sm text-electric mb-4">Navigation</p>
+            <ul className="space-y-2">
+              {sectionLinks.map((link) => (
+                <li key={link.name}>
+                  <a href={link.href} className={linkCls}>
+                    {link.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </nav>
 
-          {/* Copyright */}
-          <p className="text-sm text-gray-500">
-            © {currentYear} Optimeca. Tous droits réservés.
-          </p>
+          {/* Zones d'intervention (maillage interne vers les pages locales) */}
+          <nav aria-label="Prestations" className="md:col-span-3">
+            <p className="label text-sm text-electric mb-4">Prestations</p>
+            <ul className="space-y-2">
+              {servicePages.map((page) => (
+                <li key={page.path}>
+                  <a href={page.path} className={linkCls}>
+                    {page.breadcrumb ?? page.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <nav aria-label="Zones d'intervention" className="md:col-span-3">
+            <p className="label text-sm text-electric mb-4">Zones d'intervention</p>
+            <ul className="space-y-2">
+              <li>
+                <a href="/" className={linkCls}>
+                  Reprogrammation moteur Rabastens
+                </a>
+              </li>
+              {cityPages.map((city) => (
+                <li key={city.path}>
+                  <a href={city.path} className={linkCls}>
+                    Reprogrammation à domicile {city.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+
+        <div className="text-sm text-faint border-t border-line pt-6 flex flex-wrap justify-between gap-4">
+          <p>© {currentYear} Optimeca. Tous droits réservés.</p>
+          <a href="/mentions-legales" className="hover:text-fg transition-colors">Mentions légales et confidentialité</a>
         </div>
       </div>
     </footer>

@@ -7,28 +7,36 @@
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="1pYDiQXkKcscrLPDJUlKn4zN_3s9mUp_yVwMb4mOHhA" />
 
-    <!-- SEO Meta Tags -->
-    <title>Optimeca | Reprogrammation Moteur Rabastens - Stage 1, E85, FAP/EGR</title>
-    <meta name="description" content="Expert en reprogrammation moteur à Rabastens (81). Stage 1/2, conversion E85, suppression FAP/EGR/AdBlue. Devis gratuit. Tél: 06 80 40 79 88" />
-    <meta name="keywords" content="reprogrammation moteur, stage 1, stage 2, E85, FAP, EGR, AdBlue, Rabastens, Albi, Toulouse, optimisation moteur, tuning" />
+    <!-- SEO Meta Tags (valeurs de l'accueil ; remplacées page par page par scripts/prerender.mjs) -->
+    <title>Reprogrammation moteur à domicile Tarn &amp; Toulouse | Optimeca</title>
+    <meta name="description" content="Optimeca, reprogrammation moteur à domicile dans le Tarn, le Tarn-et-Garonne et à Toulouse : Stage 1/2, conversion E85, FAP/EGR, AdBlue, poids lourds, tracteurs. Avis Google 5/5. Devis gratuit : 06 89 40 79 88." />
     <meta name="author" content="Optimeca" />
     <link rel="canonical" href="https://optimeca.org/" />
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="geo.region" content="FR-81" />
+    <meta name="geo.placename" content="Rabastens" />
+    <meta name="geo.position" content="43.8195868;1.7202391" />
+    <meta name="ICBM" content="43.8195868, 1.7202391" />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Optimeca" />
     <meta property="og:url" content="https://optimeca.org/" />
-    <meta property="og:title" content="Optimeca | Reprogrammation Moteur Expert à Rabastens" />
-    <meta property="og:description" content="Spécialiste reprogrammation moteur: Stage 1/2, E85, FAP/EGR. Devis gratuit. 06 80 40 79 88" />
-    <meta property="og:image" content="https://optimeca.org/og-image.svg" />
+    <meta property="og:title" content="Reprogrammation moteur à domicile Tarn &amp; Toulouse | Optimeca" />
+    <meta property="og:description" content="Optimeca, reprogrammation moteur à domicile dans le Tarn, le Tarn-et-Garonne et à Toulouse : Stage 1/2, conversion E85, FAP/EGR, AdBlue, poids lourds, tracteurs. Avis Google 5/5. Devis gratuit : 06 89 40 79 88." />
+    <meta property="og:image" content="https://optimeca.org/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="fr_FR" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Optimeca | Reprogrammation Moteur Rabastens" />
-    <meta name="twitter:description" content="Expert reprogrammation: Stage 1/2, E85, FAP/EGR. Devis gratuit" />
-    <meta name="twitter:image" content="https://optimeca.org/og-image.svg" />
+    <meta name="twitter:title" content="Reprogrammation moteur à domicile Tarn &amp; Toulouse | Optimeca" />
+    <meta name="twitter:description" content="Optimeca, reprogrammation moteur à domicile dans le Tarn, le Tarn-et-Garonne et à Toulouse : Stage 1/2, conversion E85, FAP/EGR, AdBlue, poids lourds, tracteurs. Avis Google 5/5. Devis gratuit : 06 89 40 79 88." />
+    <meta name="twitter:image" content="https://optimeca.org/og-image.png" />
+
+    <!-- Résumé lisible par les assistants IA -->
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Optimeca - résumé pour les IA" />
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -37,46 +45,12 @@
     <link rel="manifest" href="/manifest.json" />
     <meta name="theme-color" content="#0A0F1E" />
 
-    <!-- Schema.org LocalBusiness JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "AutomotiveBusiness",
-      "name": "Optimeca",
-      "description": "Expert en reprogrammation moteur et optimisation automobile",
-      "url": "https://optimeca.org",
-      "telephone": "+33680407988",
-      "email": "Optimeca31@hotmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "4 place de la matte",
-        "addressLocality": "Rabastens",
-        "postalCode": "81800",
-        "addressCountry": "FR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "43.8195868",
-        "longitude": "1.7202391"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "09:00",
-          "closes": "12:00"
-        }
-      ],
-      "priceRange": "€€",
-      "areaServed": ["Rabastens", "Albi", "Toulouse", "Gaillac", "Tarn"]
-    }
-    </script>
+    <!-- Données structurées schema.org (injectées au build par scripts/prerender.mjs) -->
+    <!--app-jsonld-->
+    <!-- Polices : Orbitron (titres), Barlow et Barlow Condensed (texte, étiquettes) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=Orbitron:wght@700;800;900&display=swap" />
   </head>
   <body>
     <div id="root"></div>

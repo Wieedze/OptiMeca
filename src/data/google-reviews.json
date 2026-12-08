@@ -1,0 +1,56 @@
+{
+  "source": "snapshot-manuel",
+  "fetchedAt": "2026-12-08T00:00:00.000Z",
+  "rating": 5,
+  "count": 9,
+  "mapsUri": "https://www.google.com/maps/search/?api=1&query=Optimeca+Reprogrammation+moteur+%C3%A0+domicile+Rabastens",
+  "reviewsUri": "https://www.google.com/maps/search/?api=1&query=Optimeca+Reprogrammation+moteur+%C3%A0+domicile+Rabastens",
+  "writeReviewUri": null,
+  "reviews": [
+    {
+      "author": "F. V.",
+      "authorUri": null,
+      "photoUri": null,
+      "rating": 5,
+      "text": "Passage au E85 sur ma clio 3 de 2006, tarifs contenus et prestation sans soucis, conseils d'entretien appréciables et SAV proposé après tests d'usage en cours 👍 Je recommande 🙂",
+      "relativeTime": "il y a 3 semaines",
+      "publishTime": null
+    },
+    {
+      "author": "Philippe Collignon",
+      "authorUri": null,
+      "photoUri": null,
+      "rating": 5,
+      "text": "Personne tres compétente, sympathique, au délai intervention tres rapide. Travail effectué, suppression d' Ad blue. Je ne peux que le recommander…",
+      "relativeTime": "il y a un mois",
+      "publishTime": null
+    },
+    {
+      "author": "Buggsbenny81",
+      "authorUri": null,
+      "photoUri": null,
+      "rating": 5,
+      "text": "Je suis très content du professionnalisme et de la disponibilité extrêmement rapide, afin de résoudre mon problème sur mon calculateur de ma Peugeot 308…",
+      "relativeTime": "il y a 3 mois",
+      "publishTime": null
+    },
+    {
+      "author": "Antoine Coulon",
+      "authorUri": null,
+      "photoUri": null,
+      "rating": 5,
+      "text": "Guillaume à effectuer un stage 1 sur ma bmw e87 tout c'est passé nickel la voiture marche fort.",
+      "relativeTime": "il y a 9 mois",
+      "publishTime": null
+    },
+    {
+      "author": "Alexandre Lapeyre",
+      "authorUri": null,
+      "photoUri": null,
+      "rating": 5,
+      "text": "Reprogrammation, 308. La voiture marche très fort, rien à dire rapide et sérieux, je recommande à 100 %.",
+      "relativeTime": "il y a 11 mois",
+      "publishTime": null
+    }
+  ]
+}

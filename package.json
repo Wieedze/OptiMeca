@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/fetch-reviews.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "reviews": "node scripts/fetch-reviews.mjs",
+    "reviews:find": "node scripts/fetch-reviews.mjs --find"
   },
   "dependencies": {
     "@radix-ui/react-label": "^2.1.8",

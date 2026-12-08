@@ -1,363 +1,176 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+/*
+  Thème Optimeca : bleu nuit, bleu électrique, or.
+  Tailwind 4 lit les couleurs ici (@theme). L'ancien tailwind.config.js n'était pas chargé :
+  les classes bg-accent, text-electric, bg-dark… ne produisaient aucun style.
+  Polices chargées dans index.html.
+*/
+@theme {
+  --color-ink: #06101c;
+  --color-navy: #0a1929;
+  --color-panel: #0e2135;
+  --color-panel-2: #132a42;
+  --color-line: rgb(125 211 252 / 0.14);
+  --color-line-strong: rgb(125 211 252 / 0.32);
+
+  --color-primary: #0ea5e9;
+  --color-electric: #00d4ff;
+  --color-accent: #fbbf24;
+  --color-accent-strong: #f59e0b;
+  --color-accent-foreground: #06101c;
+
+  --color-fg: #e9eff6;
+  --color-muted: #a3b3c6;
+  --color-faint: #7489a1;
+
+  /* Alias conservés pour d'éventuelles anciennes classes */
+  --color-dark: #0a1929;
+  --color-dark-light: #0e2135;
+  --color-dark-lighter: #1f3a56;
+  --color-muted-foreground: #a3b3c6;
+
+  --font-display: "Orbitron", "Barlow Condensed", sans-serif;
+  --font-sans: "Barlow", ui-sans-serif, sans-serif;
+  --font-cond: "Barlow Condensed", "Barlow", sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
 
 @layer base {
-  * {
-    box-sizing: border-box;
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    accent-color: var(--color-accent);
+    scrollbar-color: var(--color-dark-lighter) var(--color-ink);
+    caret-color: var(--color-accent);
   }
 
   body {
     margin: 0;
-    font-family: 'Inter', system-ui, sans-serif;
-    background-color: #0A1929;
-    color: white;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    background-color: var(--color-ink);
+    color: var(--color-fg);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-electric);
+    outline-offset: 3px;
+  }
+
+  a {
+    text-underline-offset: 0.22em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 }
 
-@layer utilities {
-  /* Gradients - Electric Blue Theme */
-  .text-gradient {
-    background: linear-gradient(135deg, #0EA5E9 0%, #00D4FF 50%, #38BDF8 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    background-size: 200% 200%;
-    animation: gradient-shift 3s ease infinite;
-  }
-
-  .text-gradient-slow {
-    background: linear-gradient(135deg, #0EA5E9 0%, #00D4FF 50%, #38BDF8 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    background-size: 200% 200%;
-    animation: gradient-shift 8s ease infinite;
-  }
-
-  .text-gradient-gold {
-    background: linear-gradient(135deg, #FBBF24 0%, #FCD34D 50%, #F59E0B 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    background-size: 200% 200%;
-    animation: gradient-shift 4s ease infinite;
-  }
-
-  /* Glow Effects - Electric Blue */
-  .glow-blue {
-    box-shadow: 0 0 30px rgba(14, 165, 233, 0.4), 0 0 60px rgba(14, 165, 233, 0.2);
-  }
-
-  .glow-blue-strong {
-    box-shadow: 0 0 40px rgba(14, 165, 233, 0.6), 0 0 80px rgba(14, 165, 233, 0.3), 0 0 120px rgba(14, 165, 233, 0.1);
-  }
-
-  .glow-electric {
-    box-shadow: 0 0 30px rgba(0, 212, 255, 0.5), 0 0 60px rgba(0, 212, 255, 0.3);
-  }
-
-  .glow-gold {
-    box-shadow: 0 0 30px rgba(251, 191, 36, 0.4), 0 0 60px rgba(251, 191, 36, 0.2);
-  }
-
-  /* Glassmorphism - Navy Theme */
-  .glass-card {
-    background: rgba(30, 41, 59, 0.7);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(14, 165, 233, 0.2);
-  }
-
-  .glass-card-hover {
-    background: rgba(30, 58, 138, 0.8);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(14, 165, 233, 0.5);
-  }
-
-  /* Animated Background - Navy Theme */
-  .bg-animated-gradient {
-    background: linear-gradient(135deg, #0A1929 0%, #1E3A8A 50%, #0A1929 100%);
-    background-size: 200% 200%;
-    animation: gradient-shift 15s ease infinite;
-  }
-
-  .bg-circuit-pattern {
-    background-color: #0A1929;
-    background-image:
-      linear-gradient(rgba(14, 165, 233, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(14, 165, 233, 0.03) 1px, transparent 1px);
-    background-size: 50px 50px;
-  }
-
-  /* Shimmer Effect */
-  .shimmer {
-    position: relative;
-    overflow: hidden;
-  }
-
-  .shimmer::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-    animation: shimmer 3s infinite;
-  }
-
-  /* Floating Animation */
-  .float {
-    animation: float 6s ease-in-out infinite;
-  }
-
-  /* Pulse Glow */
-  .pulse-glow {
-    animation: pulse-glow 2s ease-in-out infinite;
-  }
-
-  /* Hero Gradient - Electric Blue */
-  .hero-gradient {
-    background: radial-gradient(
-      circle at 30% 50%,
-      rgba(14, 165, 233, 0.2) 0%,
-      rgba(0, 212, 255, 0.1) 30%,
-      transparent 60%
-    );
-  }
-
-  .hero-gradient-alt {
-    background: radial-gradient(
-      ellipse at 70% 30%,
-      rgba(0, 212, 255, 0.15) 0%,
-      transparent 50%
-    );
-  }
-
-  /* Card Glass Effect - Navy/Blue Theme */
-  .card-glass {
-    background: rgba(30, 41, 59, 0.7);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(14, 165, 233, 0.2);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-    transition: all 0.3s ease;
-  }
-
-  .card-glass:hover {
-    background: rgba(30, 58, 138, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(14, 165, 233, 0.6);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3), 0 0 30px rgba(14, 165, 233, 0.2);
-  }
-
-  /* Circuit Lines */
-  .circuit-line {
-    position: relative;
-    overflow: hidden;
-  }
-
-  .circuit-line::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(14, 165, 233, 0.5) 20%,
-      rgba(0, 212, 255, 0.8) 50%,
-      rgba(14, 165, 233, 0.5) 80%,
-      transparent 100%
-    );
-    transform: translateY(-50%);
-    animation: circuit-flow 3s linear infinite;
-  }
-
-  /* Circuit Nodes */
-  .circuit-node {
-    position: relative;
-    width: 8px;
-    height: 8px;
-    background: #0EA5E9;
-    border-radius: 50%;
-    box-shadow: 0 0 10px rgba(14, 165, 233, 0.8), 0 0 20px rgba(14, 165, 233, 0.4);
-    animation: node-pulse 2s ease-in-out infinite;
-  }
-
-  .circuit-node::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 4px;
-    height: 4px;
-    background: #00D4FF;
-    border-radius: 50%;
-    box-shadow: 0 0 8px #00D4FF;
-  }
-
-  /* Fade In Animation */
-  .animate-fade-in {
-    animation: fade-in 0.6s ease-out forwards;
-    opacity: 0;
-  }
-
-  /* Pulse Glow Animation for badges */
-  .animate-pulse-glow {
-    animation: pulse-glow 2s ease-in-out infinite;
-  }
-
-  /* Float Animation */
-  .animate-float {
-    animation: float 3s ease-in-out infinite;
-  }
-
-  /* Glow Effect for progress bars */
-  .glow-effect {
-    box-shadow: 0 0 20px rgba(14, 165, 233, 0.6), 0 0 40px rgba(14, 165, 233, 0.3);
-  }
-
-  /* Tech/Racing Typography */
+@layer components {
+  /* Titres : Orbitron, l'identité du site */
   .tech-title {
-    font-family: 'Orbitron', 'Rajdhani', sans-serif;
+    font-family: var(--font-display);
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-weight: 700;
+    font-weight: 800;
+    letter-spacing: 0.005em;
+    line-height: 0.98;
   }
 
-  .tech-title-slanted {
-    font-family: 'Orbitron', 'Rajdhani', sans-serif;
+  /* Étiquettes, prix et chiffres : condensé, chiffres alignés */
+  .label {
+    font-family: var(--font-cond);
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-weight: 700;
-    font-style: italic;
-    transform: skewX(-5deg);
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
   }
 
-  /* SVG Circuit Lines */
-  .svg-line-blue {
-    stroke: #0EA5E9;
-    stroke-width: 2;
-    fill: none;
-    opacity: 0.7;
-    stroke-dasharray: 12 8;
-    filter: url(#glowBlue);
-    animation: dashFlow 3s linear infinite;
+  /* Coin coupé en biais, comme une cartouche de calculateur */
+  .chamfer {
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
   }
 
-  .svg-line-electric {
-    stroke: #00D4FF;
-    stroke-width: 2;
-    fill: none;
-    opacity: 0.6;
-    stroke-dasharray: 12 8;
-    filter: url(#glowBlue);
-    animation: dashFlow 4s linear infinite;
+  .chamfer-sm {
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
   }
 
-  /* SVG Circuit Nodes */
-  .svg-node-blue {
-    fill: #0EA5E9;
-    filter: url(#glowBlue);
+  /* Quadrillage du banc de puissance */
+  .dyno-grid {
+    background-image:
+      linear-gradient(var(--color-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+    background-size: 40px 40px;
   }
 
-  .svg-node-electric {
-    fill: #00D4FF;
-    filter: url(#glowBlue);
+  .no-scrollbar {
+    scrollbar-width: none;
   }
 
-  .svg-node-gold {
-    fill: #FBBF24;
-    filter: url(#glowGold);
-  }
-
-  .svg-node-blue-small {
-    fill: #0EA5E9;
-    opacity: 0.8;
-  }
-
-  .svg-node-electric-small {
-    fill: #00D4FF;
-    opacity: 0.8;
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
 
-@keyframes gradient-shift {
-  0%, 100% {
-    background-position: 0% 50%;
+/* Entrée de l'accueil : le seul mouvement mis en scène du site */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.9s var(--ease-out-expo) both;
   }
-  50% {
-    background-position: 100% 50%;
+
+  .draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 2s var(--ease-out-expo) 0.6s forwards;
+  }
+
+  .fade-late {
+    animation: fade 0.8s ease-out 1.5s both;
   }
 }
 
-@keyframes shimmer {
-  to {
-    left: 100%;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(14, 165, 233, 0.4);
-  }
-  50% {
-    box-shadow: 0 0 40px rgba(14, 165, 233, 0.8);
-  }
-}
-
-@keyframes circuit-flow {
-  0% {
-    background-position: 0% 0%;
-  }
-  100% {
-    background-position: 100% 0%;
-  }
-}
-
-@keyframes node-pulse {
-  0%, 100% {
-    box-shadow: 0 0 10px rgba(14, 165, 233, 0.8), 0 0 20px rgba(14, 165, 233, 0.4);
-    transform: scale(1);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(0, 212, 255, 1), 0 0 40px rgba(0, 212, 255, 0.6);
-    transform: scale(1.1);
-  }
-}
-
-@keyframes dashFlow {
-  to {
-    stroke-dashoffset: -100;
-  }
-}
-
-@keyframes fade-in {
+@keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(28px);
+    filter: blur(6px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }

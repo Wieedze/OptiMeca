@@ -1,23 +1,13 @@
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Services from './components/Services';
-import Benefits from './components/Benefits';
-import Expertise from './components/Expertise';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import HomePage from "./pages/HomePage";
+import CityPageView from "./pages/CityPageView";
+import LegalPage from "./pages/LegalPage";
+import { findRoute } from "./routes";
 
-function App() {
-  return (
-    <div className="min-h-screen bg-dark">
-      <Header />
-      <Hero />
-      <Services />
-      <Benefits />
-      <Expertise />
-      <Contact />
-      <Footer />
-    </div>
-  );
+// Routage minimal : chaque page est pré-rendue en HTML statique au build (voir scripts/prerender.mjs).
+function App({ path }: { path: string }) {
+  const route = findRoute(path);
+  if (route.legal) return <LegalPage />;
+  return route.city ? <CityPageView city={route.city} /> : <HomePage />;
 }
 
 export default App;

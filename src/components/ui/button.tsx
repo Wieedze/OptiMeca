@@ -4,22 +4,20 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "font-display inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-bold ring-offset-dark transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 tracking-wider uppercase",
+  "label chamfer-sm inline-flex items-center justify-center gap-2 whitespace-nowrap transition-[background-color,color,box-shadow,translate] duration-200 ease-out disabled:pointer-events-none disabled:opacity-50 active:translate-y-px",
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary-dark glow-orange hover:scale-105",
-        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border-2 border-white bg-transparent text-white hover:bg-white hover:text-dark",
-        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-dark-light hover:text-primary",
-        link: "text-primary underline-offset-4 hover:underline",
+        default: "bg-accent text-accent-foreground hover:bg-[#ffd149]",
+        outline: "bg-transparent text-fg shadow-[inset_0_0_0_1.5px_var(--color-line-strong)] hover:shadow-[inset_0_0_0_1.5px_var(--color-electric)] hover:text-electric",
+        ghost: "text-fg hover:text-electric",
+        link: "text-electric underline-offset-4 hover:underline",
       },
       size: {
-        default: "px-8 py-4 text-lg",
-        sm: "px-4 py-2 text-sm",
-        lg: "px-10 py-5 text-xl",
-        icon: "h-10 w-10",
+        default: "h-12 px-6 text-base",
+        sm: "h-10 px-4 text-sm",
+        lg: "h-14 px-8 text-lg",
+        icon: "h-11 w-11",
       },
     },
     defaultVariants: {
@@ -36,13 +34,22 @@ export interface ButtonProps
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, ...props }, ref) => {
+  ({ className, variant, size, asChild = false, children, ...props }, ref) => {
+    const classes = cn(buttonVariants({ variant, size, className }));
+
+    // asChild : applique le style du bouton directement à l'enfant (ex. un <a>),
+    // pour éviter un <a> imbriqué dans un <button> (HTML invalide).
+    if (asChild && React.isValidElement<{ className?: string }>(children)) {
+      return React.cloneElement(children, {
+        ...(props as Record<string, unknown>),
+        className: cn(classes, children.props.className),
+      });
+    }
+
     return (
-      <button
-        className={cn(buttonVariants({ variant, size, className }))}
-        ref={ref}
-        {...props}
-      />
+      <button className={classes} ref={ref} {...props}>
+        {children}
+      </button>
     );
   }
 );

@@ -2,13 +2,13 @@ import * as React from "react";
 
 import { cn } from "@/lib/utils";
 
-export interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {}
+export type TextareaProps = React.TextareaHTMLAttributes<HTMLTextAreaElement>;
 
 const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(({ className, ...props }, ref) => {
   return (
     <textarea
       className={cn(
-        "flex min-h-[80px] w-full rounded-lg border border-dark-lighter bg-dark px-3 py-2 text-sm text-white ring-offset-dark placeholder:text-gray-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-50 resize-none transition-all",
+        "flex min-h-[96px] w-full border-0 border-b border-line-strong bg-transparent px-0 py-3 text-base text-fg placeholder:text-faint transition-colors hover:border-muted focus-visible:outline-none focus-visible:border-electric disabled:cursor-not-allowed disabled:opacity-50 resize-none",
         className
       )}
       ref={ref}
