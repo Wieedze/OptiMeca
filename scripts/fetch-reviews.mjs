@@ -1,7 +1,7 @@
 // Récupère la note, le nombre d'avis, les avis et les photos de la fiche Google Optimeca
 // (API Google Places "New") : src/data/google-reviews.json, src/data/google-photos.json et public/photos/google/.
 //
-// Variables d'environnement (Vercel > Settings > Environment Variables, ou fichier .env.local en local) :
+// Variables d'environnement (Cloudflare Pages > Settings > Variables and Secrets, ou fichier .env.local en local) :
 //   GOOGLE_PLACES_API_KEY  clé API Google Cloud avec "Places API (New)" activée
 //   GOOGLE_PLACE_ID        identifiant de la fiche (voir --find ci-dessous)
 //

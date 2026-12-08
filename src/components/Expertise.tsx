@@ -1,7 +1,15 @@
 import { Lock, Undo2, BadgeCheck } from "lucide-react";
 import expertImg from "../assets/images/expert.jpeg";
-import relationClientImg from "../assets/images/relation client.jpeg";
 import SectionHeading from "@/components/SectionHeading";
+import { BUSINESS, PHONE_HREF } from "@/data/business";
+
+// Étapes reprises des infos déjà présentes sur le site (devis gratuit, diagnostic, à domicile, test sur route).
+const interventionSteps = [
+  { title: "Devis gratuit", text: "Par téléphone ou via le formulaire, réponse sous 24h" },
+  { title: "Diagnostic complet", text: "Contrôle du véhicule et lecture du fichier d'origine" },
+  { title: "Intervention à domicile", text: "Dans le Tarn, le Tarn-et-Garonne et autour de Toulouse" },
+  { title: "Test sur route", text: "Vérification du résultat et conseils d'entretien" },
+];
 
 const stats = [
   { value: "5+", label: "Années d'expérience" },
@@ -56,12 +64,31 @@ const Expertise = () => {
             </figcaption>
           </figure>
           <figure className="md:col-span-5 md:mt-32">
-            <img
-              src={relationClientImg}
-              alt="Service client de qualité"
-              loading="lazy"
-              className="chamfer w-full aspect-[4/5] object-cover"
-            />
+            {/* Déroulé d'une intervention, à la place d'une photo de banque d'images.
+                À remplacer par une vraie photo d'Optimeca en intervention quand elle existe. */}
+            <div className="chamfer dyno-grid bg-panel w-full md:aspect-[4/5] p-7 md:p-9 flex flex-col">
+              <p className="label text-sm text-muted">Votre intervention</p>
+              <ol className="mt-6 flex-1 flex flex-col justify-between gap-6">
+                {interventionSteps.map((step, i) => (
+                  <li key={step.title} className="grid grid-cols-[2.25rem_1fr] gap-x-4 items-start">
+                    <span className="label text-sm text-ink bg-electric w-9 h-9 grid place-items-center chamfer-sm">
+                      {i + 1}
+                    </span>
+                    <div>
+                      <p className="label text-xl text-fg leading-tight">{step.title}</p>
+                      <p className="text-muted text-[0.95rem]">{step.text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <a
+                href={PHONE_HREF}
+                className="mt-6 pt-5 border-t border-line-strong flex items-center justify-between gap-3 group"
+              >
+                <span className="label text-sm text-muted">Un conseil avant de vous lancer ?</span>
+                <span className="label text-xl text-accent group-hover:text-fg transition-colors whitespace-nowrap">{BUSINESS.phoneDisplay}</span>
+              </a>
+            </div>
             <figcaption className="mt-5">
               <h3 className="label text-2xl text-fg mb-1">Service client premium</h3>
               <p className="text-muted">Accompagnement personnalisé et conseils d'experts pour votre projet</p>

@@ -48,10 +48,21 @@ for (const route of routes) {
   html = html.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
 
   // "/" -> dist/index.html ; "/reprogrammation-moteur-toulouse" -> dist/reprogrammation-moteur-toulouse.html
-  // (servi sans .html grâce à "cleanUrls" dans vercel.json)
+  // (Cloudflare Pages sert /reprogrammation-moteur-toulouse sans le .html)
   const file = route.path === "/" ? "index.html" : `${route.path.slice(1)}.html`;
   writeFileSync(path.join(dist, file), html);
   console.log(`✓ ${route.path} -> dist/${file}`);
+}
+
+// 404 : Cloudflare Pages sert dist/404.html avec un vrai statut 404.
+// Sans ce fichier, Pages renverrait l'accueil pour n'importe quelle URL (mauvais pour le SEO).
+{
+  let html = readFileSync(path.join(dist, "index.html"), "utf8");
+  html = html.replace(/<title>[^<]*<\/title>/, "<title>Page introuvable | Optimeca</title>");
+  html = html.replace(/<meta name="robots" content="[^"]*" \/>/, '<meta name="robots" content="noindex, follow" />');
+  html = html.replace(/<link rel="canonical"[^>]*>\s*/, "");
+  writeFileSync(path.join(dist, "404.html"), html);
+  console.log("✓ 404.html");
 }
 
 // Sitemap généré à partir des routes (une vraie URL par page, pas d'ancres #).

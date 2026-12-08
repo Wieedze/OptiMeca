@@ -2,8 +2,10 @@
 # et données Google renouvelées régulièrement (règles d'utilisation de l'API Places).
 #
 # Mise en place :
-# 1. Vercel > Project > Settings > Git > Deploy Hooks : créer un hook sur la branche "main", copier l'URL.
-# 2. GitHub > repo > Settings > Secrets and variables > Actions : secret VERCEL_DEPLOY_HOOK_URL = cette URL.
+# 1. Cloudflare > Workers & Pages > projet > Settings > Builds > Deploy Hooks :
+#    créer un hook sur la branche "main", copier l'URL.
+# 2. GitHub > repo > Settings > Secrets and variables > Actions :
+#    secret CLOUDFLARE_DEPLOY_HOOK_URL = cette URL.
 name: Reconstruction hebdomadaire
 
 on:
@@ -15,12 +17,12 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Déclencher un déploiement Vercel
+      - name: Déclencher un déploiement Cloudflare Pages
         env:
-          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}
         run: |
           if [ -z "$HOOK" ]; then
-            echo "Secret VERCEL_DEPLOY_HOOK_URL absent : rien à faire."
+            echo "Secret CLOUDFLARE_DEPLOY_HOOK_URL absent : rien à faire."
             exit 0
           fi
           curl -fsS -X POST "$HOOK"

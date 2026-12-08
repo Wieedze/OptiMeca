@@ -11,7 +11,7 @@
 TECHNIQUE
 ---------
 ✅ Site en ligne sur domaine professionnel : optimeca.org
-✅ DNS configurés (Cloudflare → Vercel)
+✅ DNS et hébergement sur Cloudflare (Cloudflare Pages)
 ✅ SSL/HTTPS actif
 ✅ Site responsive (mobile/tablet/desktop)
 ✅ Favicon SVG fonctionnel

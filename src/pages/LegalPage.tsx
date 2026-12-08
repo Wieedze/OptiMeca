@@ -9,7 +9,7 @@ const LEGAL = {
   status: "Entrepreneur individuel (EI)",
   tradeName: "Optimeca",
   siret: "980 103 097 00039",
-  host: "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis - vercel.com",
+  host: "Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis - cloudflare.com",
 };
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
