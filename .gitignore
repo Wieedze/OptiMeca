@@ -26,3 +26,4 @@ dist-ssr
 # Photos brutes (WhatsApp, plaques visibles) et métadonnées Windows : jamais dans le repo
 public/WhatsApp*
 *:Zone.Identifier
+photos-originales/
