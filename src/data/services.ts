@@ -37,7 +37,7 @@ export const services = [
   },
   {
     icon: Shield,
-    title: "Suppression FAP/EGR",
+    title: "Solution FAP/EGR",
     description: "Désactivation sécurisée des systèmes antipollution avec reprogrammation adaptée.",
     gain: "Fiabilité",
     price: "150€",
@@ -59,7 +59,7 @@ export const services = [
   },
   {
     icon: Droplet,
-    title: "Suppression AdBlue",
+    title: "Solution AdBlue",
     description: "Désactivation du système AdBlue/SCR pour éliminer les problèmes de consommation et de maintenance.",
     gain: "Économie",
     price: "250€",

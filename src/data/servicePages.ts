@@ -2,7 +2,7 @@ import type { CityPage } from "./cities";
 import { BUSINESS } from "./business";
 
 // Pages par prestation : requêtes plus précises et moins concurrentielles que "reprog Toulouse".
-// Même gabarit que les pages villes (CityPageView). Pas de page dédiée aux suppressions FAP/EGR/AdBlue
+// Même gabarit que les pages villes (CityPageView). Pas de page dédiée aux solutions FAP/EGR/AdBlue
 // (interdites en France sur les véhicules qui roulent sur route).
 
 const zonesCommunes = [

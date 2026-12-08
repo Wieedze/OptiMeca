@@ -1,5 +1,6 @@
 import { Lock, Undo2, BadgeCheck } from "lucide-react";
 import expertImg from "../assets/images/expert.jpeg";
+import habitacleImg from "../assets/images/realisations/intervention-habitacle.jpg";
 import SectionHeading from "@/components/SectionHeading";
 import { BUSINESS, PHONE_HREF } from "@/data/business";
 
@@ -64,36 +65,43 @@ const Expertise = () => {
             </figcaption>
           </figure>
           <figure className="md:col-span-5 md:mt-32">
-            {/* Déroulé d'une intervention, à la place d'une photo de banque d'images.
-                À remplacer par une vraie photo d'Optimeca en intervention quand elle existe. */}
-            <div className="chamfer dyno-grid bg-panel w-full md:aspect-[4/5] p-7 md:p-9 flex flex-col">
-              <p className="label text-sm text-muted">Votre intervention</p>
-              <ol className="mt-6 flex-1 flex flex-col justify-between gap-6">
-                {interventionSteps.map((step, i) => (
-                  <li key={step.title} className="grid grid-cols-[2.25rem_1fr] gap-x-4 items-start">
-                    <span className="label text-sm text-ink bg-electric w-9 h-9 grid place-items-center chamfer-sm">
-                      {i + 1}
-                    </span>
-                    <div>
-                      <p className="label text-xl text-fg leading-tight">{step.title}</p>
-                      <p className="text-muted text-[0.95rem]">{step.text}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-              <a
-                href={PHONE_HREF}
-                className="mt-6 pt-5 border-t border-line-strong flex items-center justify-between gap-3 group"
-              >
-                <span className="label text-sm text-muted">Un conseil avant de vous lancer ?</span>
-                <span className="label text-xl text-accent group-hover:text-fg transition-colors whitespace-nowrap">{BUSINESS.phoneDisplay}</span>
-              </a>
-            </div>
+            <img
+              src={habitacleImg}
+              alt="Reprogrammation à domicile : ordinateur et boîtier de reprogrammation branchés dans l'habitacle d'une DS"
+              loading="lazy"
+              className="chamfer w-full aspect-[4/5] object-cover"
+            />
             <figcaption className="mt-5">
               <h3 className="label text-2xl text-fg mb-1">Service client premium</h3>
               <p className="text-muted">Accompagnement personnalisé et conseils d'experts pour votre projet</p>
             </figcaption>
           </figure>
+        </div>
+
+        {/* Déroulé d'une intervention, en frise */}
+        <div className="mt-20 chamfer dyno-grid bg-panel p-7 md:p-10">
+          <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+            <p className="label text-sm text-muted">Votre intervention</p>
+            <a href={PHONE_HREF} className="group flex flex-wrap items-baseline gap-x-3">
+              <span className="label text-sm text-muted">Un conseil avant de vous lancer ?</span>
+              <span className="label text-xl text-accent group-hover:text-fg transition-colors whitespace-nowrap">
+                {BUSINESS.phoneDisplay}
+              </span>
+            </a>
+          </div>
+          <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8">
+            {interventionSteps.map((step, i) => (
+              <li key={step.title} className="grid grid-cols-[2.25rem_1fr] gap-x-4 items-start">
+                <span className="label text-sm text-ink bg-electric w-9 h-9 grid place-items-center chamfer-sm">
+                  {i + 1}
+                </span>
+                <div>
+                  <p className="label text-xl text-fg leading-tight">{step.title}</p>
+                  <p className="text-muted text-[0.95rem]">{step.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
 
         {/* Chiffres : une seule bande, séparée par des filets */}

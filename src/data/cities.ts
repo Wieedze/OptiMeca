@@ -66,7 +66,7 @@ export const cityPages: CityPage[] = [
       },
       {
         q: "Combien coûte une reprogrammation à Toulouse chez Optimeca ?",
-        a: "Le Stage 1 et le Stage 2 sont sur devis selon le véhicule. Conversion E85 : 350 €. Suppression FAP/EGR : 150 €. Suppression AdBlue : 250 €. Diagnostic complet à 60 €, offert pour toute prestation.",
+        a: "Le Stage 1 et le Stage 2 sont sur devis selon le véhicule. Conversion E85 : 350 €. Solution FAP/EGR : 150 €. Solution AdBlue : 250 €. Diagnostic complet à 60 €, offert pour toute prestation.",
       },
       {
         q: "Comment préparer l'intervention ?",

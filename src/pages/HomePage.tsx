@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Benefits from "@/components/Benefits";
 import Expertise from "@/components/Expertise";
-import GooglePhotos from "@/components/GooglePhotos";
+import Gallery from "@/components/Gallery";
 import Zones from "@/components/Zones";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
@@ -17,8 +17,8 @@ const HomePage = () => (
       <Hero />
       <Services />
       <Benefits />
-      <GooglePhotos />
       <Expertise />
+      <Gallery />
       <Zones />
       <Faq items={generalFaq} />
       <Contact />

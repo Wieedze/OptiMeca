@@ -8,6 +8,7 @@ const sectionLinks = [
   { name: "Services", href: "/#services" },
   { name: "Avantages", href: "/#avantages" },
   { name: "Expertise", href: "/#expertise" },
+  { name: "Réalisations", href: "/#realisations" },
   { name: "FAQ", href: "/#faq" },
   { name: "Contact", href: "/#contact" },
 ];
