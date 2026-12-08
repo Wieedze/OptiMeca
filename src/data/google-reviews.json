@@ -1,56 +1,56 @@
 {
-  "source": "snapshot-manuel",
-  "fetchedAt": "2026-12-08T00:00:00.000Z",
+  "source": "google-places-api",
+  "fetchedAt": "2026-12-08T15:01:34.290Z",
   "rating": 5,
   "count": 9,
-  "mapsUri": "https://www.google.com/maps/search/?api=1&query=Optimeca+Reprogrammation+moteur+%C3%A0+domicile+Rabastens",
-  "reviewsUri": "https://www.google.com/maps/search/?api=1&query=Optimeca+Reprogrammation+moteur+%C3%A0+domicile+Rabastens",
-  "writeReviewUri": null,
+  "mapsUri": "https://maps.google.com/?cid=14410144320301968879&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "reviewsUri": "https://www.google.com/maps/place//data=!4m4!3m3!1s0x12ac297677c6aa2f:0xc7fb1de93db62def!9m1!1b1?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "writeReviewUri": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x12ac297677c6aa2f:0xc7fb1de93db62def!12e1?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "reviews": [
     {
-      "author": "F. V.",
-      "authorUri": null,
-      "photoUri": null,
+      "author": "Buggsbenny81",
+      "authorUri": "https://www.google.com/maps/contrib/108020652265604974224/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWAs5JV-NCNFsVaghBLbzYCSMbQSBUONXW4fSabOVZgkeJlmiA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
-      "text": "Passage au E85 sur ma clio 3 de 2006, tarifs contenus et prestation sans soucis, conseils d'entretien appréciables et SAV proposé après tests d'usage en cours 👍 Je recommande 🙂",
-      "relativeTime": "il y a 3 semaines",
-      "publishTime": null
+      "text": "Je suis très content du professionnalisme et de la disponibilité extrêmement rapide, afin de résoudre mon problème sur mon calculateur de ma Peugeot 308.\nLe clonage a été très bien réalisé sur mon nouveau calculateur, et mon moteur tourne parfaitement.\nUn grand merci a Guillaume pour son travail.\nJe vous le recommande à 100% .",
+      "relativeTime": "il y a 3 mois",
+      "publishTime": "2026-08-17T21:10:55.700237189Z"
+    },
+    {
+      "author": "F. V.",
+      "authorUri": "https://www.google.com/maps/contrib/108752137239725223277/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUmu2N0XNd1YYeicGE29jhqbcIZpJwKGw0kB2HapPRXK642xcM8NQ=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "text": "Passage au E85 sur ma  clio 3 de 2006, tarifs contenus et prestation sans soucis, conseils d'entretien appréciables et SAV proposé après tests d'usage en cours 👍\nJe recommande 🙂",
+      "relativeTime": "il y a 3 semaines",
+      "publishTime": "2026-11-12T18:20:29.513731980Z"
     },
     {
       "author": "Philippe Collignon",
-      "authorUri": null,
-      "photoUri": null,
+      "authorUri": "https://www.google.com/maps/contrib/112360328081308800857/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocK-9Or4Cxj6cprbiXXSEp5c39eA6m98th3vjCcd1XzsQQt4wA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
-      "text": "Personne tres compétente, sympathique, au délai intervention tres rapide. Travail effectué, suppression d' Ad blue. Je ne peux que le recommander…",
+      "text": "Personne tres compétente, sympathique, au délai intervention tres rapide.\nTravail effectué, suppression d' Ad blue.\nJe ne peux que le recommander.",
       "relativeTime": "il y a un mois",
-      "publishTime": null
-    },
-    {
-      "author": "Buggsbenny81",
-      "authorUri": null,
-      "photoUri": null,
-      "rating": 5,
-      "text": "Je suis très content du professionnalisme et de la disponibilité extrêmement rapide, afin de résoudre mon problème sur mon calculateur de ma Peugeot 308…",
-      "relativeTime": "il y a 3 mois",
-      "publishTime": null
-    },
-    {
-      "author": "Antoine Coulon",
-      "authorUri": null,
-      "photoUri": null,
-      "rating": 5,
-      "text": "Guillaume à effectuer un stage 1 sur ma bmw e87 tout c'est passé nickel la voiture marche fort.",
-      "relativeTime": "il y a 9 mois",
-      "publishTime": null
+      "publishTime": "2026-10-13T17:21:33.152521153Z"
     },
     {
       "author": "Alexandre Lapeyre",
-      "authorUri": null,
-      "photoUri": null,
+      "authorUri": "https://www.google.com/maps/contrib/115093540187969953503/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKcCVbAfpiH2VRP09H0r3k6pTh1cPDlzm0z77hiiBPbhCru4g=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "text": "Reprogrammation, 308. La voiture marche très fort, rien à dire rapide et sérieux, je recommande à 100 %.",
-      "relativeTime": "il y a 11 mois",
-      "publishTime": null
+      "relativeTime": "il y a 11 mois",
+      "publishTime": "2026-01-05T11:36:24.112518212Z"
+    },
+    {
+      "author": "Antoine Coulon",
+      "authorUri": "https://www.google.com/maps/contrib/103687982491754170051/reviews",
+      "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLO6doaxps48Fx_pLSFmTdN643JnAw84H3Ei1zi31QcDYxGCw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Guillaume à effectuer un stage 1 sur ma bmw e87 tout c’est passé nickel la voiture marche fort.",
+      "relativeTime": "il y a 9 mois",
+      "publishTime": "2026-02-14T16:24:08.818167423Z"
     }
   ]
 }

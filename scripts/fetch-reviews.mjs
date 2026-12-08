@@ -4,6 +4,8 @@
 // Variables d'environnement (Cloudflare Pages > Settings > Variables and Secrets, ou fichier .env.local en local) :
 //   GOOGLE_PLACES_API_KEY  clé API Google Cloud avec "Places API (New)" activée
 //   GOOGLE_PLACE_ID        identifiant de la fiche (voir --find ci-dessous)
+//   GOOGLE_PHOTOS=1        télécharge aussi les photos de la fiche (désactivé par défaut :
+//                          certaines montrent des plaques lisibles, à flouter avant publication)
 //
 // Trouver le GOOGLE_PLACE_ID :
 //   node scripts/fetch-reviews.mjs --find "Optimeca Reprogrammation moteur Rabastens"
@@ -103,7 +105,9 @@ try {
   writeFileSync(outFile, JSON.stringify(data, null, 2) + "\n");
   console.log(`✓ avis Google : ${data.rating}★, ${data.count} avis, ${data.reviews.length} affichés`);
 
-  // Photos de la fiche (téléchargées pour être servies par le site, avec leur auteur)
+  // Photos de la fiche (téléchargées pour être servies par le site, avec leur auteur).
+  // Uniquement avec GOOGLE_PHOTOS=1 : sinon on garde les photos déjà validées dans le repo.
+  if (process.env.GOOGLE_PHOTOS !== "1") process.exit(0);
   const photos = [];
   const tmpDir = `${photosDir}.tmp`;
   rmSync(tmpDir, { recursive: true, force: true });
