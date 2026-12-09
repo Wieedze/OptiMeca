@@ -11,7 +11,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "Quelle différence entre un Stage 1 et un Stage 2 ?",
-    a: "Le Stage 1 est une reprogrammation sans modification mécanique : gain de puissance et de couple, moteur d'origine. Le Stage 2 va plus loin et nécessite des pièces adaptées (admission, échappement…) pour une performance maximale. Les deux sont sur devis selon le véhicule.",
+    a: "Le Stage 1 est une reprogrammation sans modification mécanique : gain de puissance et de couple, moteur d'origine. Le Stage 2 va plus loin et nécessite des pièces adaptées (admission, échappement…) pour une performance maximale. Les deux sont à partir de 350 €, selon le véhicule.",
   },
   {
     q: "Combien coûte une conversion E85 ?",
@@ -26,12 +26,8 @@ export const generalFaq: FaqItem[] = [
     a: "Oui. Le fichier d'origine de votre calculateur est sauvegardé avant toute intervention : il est possible de revenir à la configuration d'origine à tout moment.",
   },
   {
-    q: "Reprogrammez-vous les poids lourds et les tracteurs ?",
-    a: "Oui. Optimeca reprogramme aussi les poids lourds, tracteurs et engins agricoles, avec une optimisation adaptée à un usage professionnel intensif. Tarif sur devis.",
-  },
-  {
     q: "Vous déplacez-vous à domicile ?",
-    a: `Oui. Optimeca est basé à ${BUSINESS.city} (81) et intervient à domicile, au travail ou à la ferme dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31), dont Toulouse, Albi, Gaillac, Lavaur et Montauban.`,
+    a: `Oui. Optimeca est basé à ${BUSINESS.city} (81) et intervient à domicile ou au travail dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31), dont Toulouse, Albi, Gaillac, Lavaur et Montauban.`,
   },
   {
     q: "Comment obtenir un devis ?",
