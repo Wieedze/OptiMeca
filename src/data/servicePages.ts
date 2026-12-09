@@ -75,7 +75,7 @@ export const servicePages: CityPage[] = [
     intro: [
       "Le Stage 1 est une reprogrammation sans modification mécanique. Le fichier du calculateur est optimisé pour votre moteur : gain significatif de puissance et de couple, meilleures reprises, moteur d'origine.",
       "Le Stage 2 va plus loin et demande des pièces adaptées (admission, échappement…). Optimeca vérifie d'abord le matériel installé, puis réalise une optimisation avancée et une calibration complète, suivies d'un test dynamique.",
-      "Dans les deux cas, l'intervention commence par un diagnostic complet et la sauvegarde du fichier d'origine. Tarif sur devis selon le véhicule : voitures, utilitaires, poids lourds et tracteurs.",
+      "Dans les deux cas, l'intervention commence par un diagnostic complet et la sauvegarde du fichier d'origine. Tarif à partir de 350 € pour une voiture ou un utilitaire ; poids lourds et tracteurs sur devis.",
     ],
     communesTitle: "Stage 1 et Stage 2 à domicile dans ces secteurs",
     communes: zonesCommunes,
@@ -83,7 +83,7 @@ export const servicePages: CityPage[] = [
     faq: [
       {
         q: "Combien coûte un Stage 1 ?",
-        a: `Le Stage 1 et le Stage 2 sont sur devis, selon le véhicule et la motorisation. Le devis est gratuit au ${BUSINESS.phoneDisplay} ou via le formulaire.`,
+        a: `Le Stage 1 et le Stage 2 sont à partir de 350 €, selon le véhicule et la motorisation. Le devis est gratuit au ${BUSINESS.phoneDisplay} ou via le formulaire.`,
       },
       {
         q: "Faut-il modifier le moteur pour un Stage 1 ?",

@@ -11,7 +11,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "Quelle différence entre un Stage 1 et un Stage 2 ?",
-    a: "Le Stage 1 est une reprogrammation sans modification mécanique : gain de puissance et de couple, moteur d'origine. Le Stage 2 va plus loin et nécessite des pièces adaptées (admission, échappement…) pour une performance maximale. Les deux sont sur devis selon le véhicule.",
+    a: "Le Stage 1 est une reprogrammation sans modification mécanique : gain de puissance et de couple, moteur d'origine. Le Stage 2 va plus loin et nécessite des pièces adaptées (admission, échappement…) pour une performance maximale. Les deux sont à partir de 350 €, selon le véhicule.",
   },
   {
     q: "Combien coûte une conversion E85 ?",

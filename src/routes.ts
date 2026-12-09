@@ -65,7 +65,9 @@ const localBusiness = {
       return {
         "@type": "Offer",
         itemOffered: { "@type": "Service", name: s.title, description: s.description },
-        ...(price ? { price, priceCurrency: "EUR" } : {}),
+        ...(price && /partir/i.test(s.price)
+          ? { priceSpecification: { "@type": "PriceSpecification", minPrice: price, priceCurrency: "EUR" } }
+          : price ? { price, priceCurrency: "EUR" } : {}),
       };
     }),
   },

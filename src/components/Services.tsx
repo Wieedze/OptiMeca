@@ -37,10 +37,10 @@ const Services = () => {
                   <h3 className="label text-2xl md:text-[1.7rem] text-fg leading-tight normal-case tracking-[0.02em]">
                     {service.title}
                   </h3>
-                  <span className="label text-xl text-accent text-right md:hidden">{service.price}</span>
+                  <span className="label text-xl text-accent text-right md:hidden"><Price value={service.price} /></span>
                   <p className="col-span-3 md:col-span-1 text-muted text-base leading-relaxed">{service.description}</p>
                   <span className="hidden md:block label text-sm text-electric">{service.gain}</span>
-                  <span className="hidden md:block label text-2xl text-accent text-right">{service.price}</span>
+                  <span className="hidden md:block label text-2xl text-accent text-right"><Price value={service.price} /></span>
                   <Plus
                     className={`hidden md:block w-5 h-5 text-muted group-hover:text-fg transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}
                     aria-hidden="true"
@@ -96,3 +96,15 @@ const Services = () => {
 };
 
 export default Services;
+
+// « À partir de 350€ » : la mention en petit au-dessus du montant, pour tenir dans la colonne prix.
+function Price({ value }: { value: string }) {
+  const m = value.match(/^(à partir de)\s+(.+)$/i);
+  if (!m) return <>{value}</>;
+  return (
+    <>
+      <span className="block text-xs text-muted normal-case tracking-normal">{m[1]}</span>
+      {m[2]}
+    </>
+  );
+}

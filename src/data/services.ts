@@ -7,7 +7,7 @@ export const services = [
     title: "Stage 1",
     description: "Reprogrammation optimisée sans modification mécanique. Augmentation significative de puissance et de couple.",
     gain: "Stage",
-    price: "Sur devis",
+    price: "À partir de 350€",
     details: {
       avantages: ["Gain de puissance significatif", "Meilleur couple moteur", "Pas de modification mécanique", "Fichier d'origine conservé"],
       processus: ["Diagnostic initial du véhicule", "Extraction du fichier d'origine", "Optimisation personnalisée", "Flash du nouveau fichier", "Test sur route"]
@@ -18,7 +18,7 @@ export const services = [
     title: "Stage 2",
     description: "Performance maximale avec admission et échappement sport. Pour une conduite sportive ultime.",
     gain: "Stage",
-    price: "Sur devis",
+    price: "À partir de 350€",
     details: {
       avantages: ["Performance maximale", "Conduite sportive optimale", "Hardware adapté requis", "Reprise exceptionnelle"],
       processus: ["Diagnostic complet", "Vérification des hardwares", "Optimisation avancée", "Flash et calibration", "Test dynamique"]
