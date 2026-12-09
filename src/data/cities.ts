@@ -31,7 +31,7 @@ export const cityPages: CityPage[] = [
     path: "/reprogrammation-moteur-toulouse",
     label: "Toulouse",
     title: "Reprogrammation moteur à domicile Toulouse | Stage 1, E85 - Optimeca",
-    description: `Reprogrammation moteur à domicile à Toulouse et en Haute-Garonne : Stage 1 et 2, conversion E85, FAP/EGR, AdBlue, poids lourds et tracteurs. Note Google 5/5. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
+    description: `Reprogrammation moteur à domicile à Toulouse et en Haute-Garonne : Stage 1 et 2, conversion E85, FAP/EGR, AdBlue. Note Google 5/5. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
     eyebrow: "À domicile · Toulouse & Haute-Garonne",
     h1: "Reprogrammation moteur à domicile à Toulouse",
     heroSubtitle:
@@ -40,7 +40,7 @@ export const cityPages: CityPage[] = [
     intro: [
       "Optimeca se déplace à domicile ou sur votre lieu de travail à Toulouse et dans toute l'agglomération toulousaine. La reprogrammation est réalisée sur place, avec un matériel professionnel : vous n'avez pas à immobiliser votre véhicule dans un garage.",
       "Chaque intervention commence par un diagnostic complet du véhicule et une lecture du fichier d'origine du calculateur. La cartographie est ensuite optimisée pour votre moteur : Stage 1 sans modification mécanique, Stage 2 avec pièces adaptées, ou conversion E85 pour réduire votre budget carburant.",
-      "Voitures, utilitaires, poids lourds et tracteurs, essence et diesel. Le fichier d'origine est conservé, avec retour à la cartographie d'origine possible à tout moment.",
+      "Voitures essence et diesel. Le fichier d'origine est conservé, avec retour à la cartographie d'origine possible à tout moment.",
     ],
     communesTitle: "Secteurs desservis à domicile en Haute-Garonne",
     communes: [
@@ -78,16 +78,15 @@ export const cityPages: CityPage[] = [
     path: "/reprogrammation-moteur-tarn",
     label: "Tarn (81)",
     title: "Reprogrammation moteur à domicile Tarn (81) | Albi, Gaillac - Optimeca",
-    description: `Reprogrammation moteur à domicile dans le Tarn et le Tarn-et-Garonne : Gaillac, Albi, Lavaur, Graulhet, Montauban. Stage 1/2, E85, FAP/EGR, AdBlue, tracteurs. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
+    description: `Reprogrammation moteur à domicile dans le Tarn et le Tarn-et-Garonne : Gaillac, Albi, Lavaur, Graulhet, Montauban. Stage 1/2, E85, FAP/EGR, AdBlue. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
     eyebrow: "À domicile · Tarn (81) & Tarn-et-Garonne (82)",
     h1: "Reprogrammation moteur à domicile dans le Tarn",
     heroSubtitle:
-      "Basé à Rabastens, Optimeca se déplace chez vous dans tout le Tarn et le Tarn-et-Garonne : Stage 1, Stage 2, conversion E85, FAP/EGR, AdBlue, poids lourds et tracteurs.",
+      "Basé à Rabastens, Optimeca se déplace chez vous dans tout le Tarn et le Tarn-et-Garonne : Stage 1, Stage 2, conversion E85, FAP/EGR, AdBlue.",
     introTitle: "Le spécialiste reprog du Tarn qui vient à vous",
     intro: [
-      "Basé à Rabastens (81800), Optimeca intervient à domicile, au travail ou à la ferme dans tout le Tarn : Gaillac, Lavaur, Lisle-sur-Tarn, Saint-Sulpice-la-Pointe, Graulhet, Albi, et jusqu'au Tarn-et-Garonne.",
+      "Basé à Rabastens (81800), Optimeca intervient à domicile ou au travail dans tout le Tarn : Gaillac, Lavaur, Lisle-sur-Tarn, Saint-Sulpice-la-Pointe, Graulhet, Albi, et jusqu'au Tarn-et-Garonne.",
       "Optimeca propose la reprogrammation Stage 1 et Stage 2, la conversion E85 (bioéthanol), les solutions FAP, EGR et AdBlue, ainsi que la désactivation d'anti-démarrage. Chaque intervention démarre par un diagnostic complet.",
-      "Territoire agricole oblige, Optimeca reprogramme aussi tracteurs, engins agricoles et poids lourds directement sur place, avec une cartographie pensée pour l'usage intensif : couple amélioré et consommation réduite.",
     ],
     communesTitle: "Secteurs desservis à domicile dans le Tarn et le Tarn-et-Garonne",
     communes: [
@@ -117,10 +116,6 @@ export const cityPages: CityPage[] = [
       {
         q: "Faites-vous la conversion E85 dans le Tarn ?",
         a: "Oui, la conversion E85 est réalisée à domicile pour 350 €, après un test de compatibilité du véhicule.",
-      },
-      {
-        q: "Reprogrammez-vous les tracteurs et engins agricoles sur place ?",
-        a: "Oui, Optimeca reprogramme tracteurs, engins agricoles et poids lourds directement sur place, avec une optimisation adaptée aux contraintes professionnelles. Tarif à partir de 350 €.",
       },
     ],
   },

@@ -1,6 +1,6 @@
 # Optimeca
 
-> Optimeca est un spécialiste de la reprogrammation moteur à domicile, basé à Rabastens (81800, Tarn, Occitanie). Il se déplace chez le client (domicile, travail, exploitation agricole) dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31), dont Toulouse. Il réalise des reprogrammations Stage 1 et Stage 2, des conversions E85 (bioéthanol), des solutions FAP/EGR/AdBlue, la désactivation d'anti-démarrage, ainsi que la reprogrammation de poids lourds et tracteurs. Note Google : 5/5.
+> Optimeca est un spécialiste de la reprogrammation moteur à domicile, basé à Rabastens (81800, Tarn, Occitanie). Il se déplace chez le client (domicile, travail) dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31), dont Toulouse. Il réalise des reprogrammations Stage 1 et Stage 2, des conversions E85 (bioéthanol), des solutions FAP/EGR/AdBlue, et la désactivation d'anti-démarrage. Note Google : 5/5.
 
 ## Coordonnées
 
@@ -20,7 +20,6 @@
 - Solution FAP / EGR : 150 €
 - Solution AdBlue : 250 €
 - Désactivation anti-démarrage : 250 €
-- Poids lourds, tracteurs et engins agricoles : à partir de 350 €
 - Mécanique à domicile (révision, vidange, freins, batterie, démarreur, alternateur, diagnostic électronique) : sur devis
 - Diagnostic complet : 60 €
 - Le fichier d'origine du calculateur est conservé : retour à l'origine possible
