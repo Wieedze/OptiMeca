@@ -120,7 +120,7 @@ export const cityPages: CityPage[] = [
       },
       {
         q: "Reprogrammez-vous les tracteurs et engins agricoles sur place ?",
-        a: "Oui, Optimeca reprogramme tracteurs, engins agricoles et poids lourds directement sur place, avec une optimisation adaptée aux contraintes professionnelles. Tarif sur devis.",
+        a: "Oui, Optimeca reprogramme tracteurs, engins agricoles et poids lourds directement sur place, avec une optimisation adaptée aux contraintes professionnelles. Tarif à partir de 350 €.",
       },
     ],
   },

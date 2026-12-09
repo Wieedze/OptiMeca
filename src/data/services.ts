@@ -73,7 +73,7 @@ export const services = [
     title: "Poids Lourds & Agricole",
     description: "Reprogrammation spécialisée pour poids lourds, tracteurs et engins agricoles. Optimisation adaptée aux contraintes professionnelles.",
     gain: "Pro",
-    price: "Sur devis",
+    price: "À partir de 350€",
     details: {
       avantages: ["Optimisation pour usage intensif", "Réduction consommation carburant", "Couple moteur amélioré", "Adaptée aux contraintes professionnelles"],
       processus: ["Diagnostic véhicule professionnel", "Analyse usage et contraintes", "Reprogrammation sur-mesure", "Tests en conditions réelles", "Validation performance"]

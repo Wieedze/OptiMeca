@@ -27,7 +27,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "Reprogrammez-vous les poids lourds et les tracteurs ?",
-    a: "Oui. Optimeca reprogramme aussi les poids lourds, tracteurs et engins agricoles, avec une optimisation adaptée à un usage professionnel intensif. Tarif sur devis.",
+    a: "Oui. Optimeca reprogramme aussi les poids lourds, tracteurs et engins agricoles, avec une optimisation adaptée à un usage professionnel intensif. Tarif à partir de 350 €.",
   },
   {
     q: "Vous déplacez-vous à domicile ?",
