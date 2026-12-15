@@ -1,3 +1,4 @@
+import { AlertTriangle } from "lucide-react";
 import { BUSINESS, ADDRESS_DISPLAY, PHONE_HREF } from "@/data/business";
 import { cityPages } from "@/data/cities";
 import { servicePages } from "@/data/servicePages";
@@ -93,6 +94,23 @@ const Footer = () => {
           <p>© {currentYear} Optimeca. Tous droits réservés.</p>
           <a href="/mentions-legales" className="hover:text-fg transition-colors">Mentions légales et confidentialité</a>
         </div>
+
+        <section aria-labelledby="legal-warning-title" className="mt-8 border border-accent/60 bg-accent/5 p-5 md:p-6">
+          <div className="flex items-start gap-3">
+            <AlertTriangle className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+            <div className="space-y-3">
+              <h2 id="legal-warning-title" className="text-lg font-semibold text-accent">
+                Avertissement légal
+              </h2>
+              <p className="text-sm text-fg">
+                La suppression d'une disposition anti-pollution (FAP, EGR, AdBlue) est interdite en circulation routière. Cette modification est autorisée uniquement pour un usage sur circuit fermé ou pour l'export vers des pays où cette législation ne s'applique pas.
+              </p>
+              <p className="text-sm italic text-muted">
+                Conformément à la réglementation française en vigueur, nous déclinons toute responsabilité en cas d'utilisation non conforme sur la voie publique.
+              </p>
+            </div>
+          </div>
+        </section>
       </div>
     </footer>
   );
