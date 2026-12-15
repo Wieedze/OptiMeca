@@ -83,9 +83,6 @@ const Services = () => {
         </ul>
 
         <div className="mt-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <p className="text-muted">
-            <span className="label text-accent text-lg">Diagnostic complet : 60€</span>
-          </p>
           <Button asChild size="lg">
             <a href="#contact">Demander un devis personnalisé</a>
           </Button>
