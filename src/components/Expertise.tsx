@@ -1,6 +1,6 @@
 import { Lock, Undo2, BadgeCheck } from "lucide-react";
 import expertImg from "../assets/images/expert.jpeg";
-import habitacleImg from "../assets/images/realisations/intervention-habitacle.jpg";
+import habitacleImg from "../assets/images/realisations/bmw-habitacle.jpg";
 import SectionHeading from "@/components/SectionHeading";
 import { BUSINESS, PHONE_HREF } from "@/data/business";
 
@@ -67,7 +67,7 @@ const Expertise = () => {
           <figure className="md:col-span-5 md:mt-32">
             <img
               src={habitacleImg}
-              alt="Reprogrammation à domicile : ordinateur et boîtier de reprogrammation branchés dans l'habitacle d'une DS"
+              alt="Reprogrammation à domicile : ordinateur et boîtier de reprogrammation branchés dans l'habitacle d'une BMW"
               loading="lazy"
               className="chamfer w-full aspect-[4/5] object-cover"
             />

@@ -1,23 +1,13 @@
 import { useRef } from "react";
-import { Zap, Euro, Rocket, Shield, Clock, Leaf, ChevronLeft, ChevronRight, Star, ArrowUpRight } from "lucide-react";
+import { Clock, Shield, Leaf, Droplet, ScanSearch, Undo2, ChevronLeft, ChevronRight, Star, ArrowUpRight } from "lucide-react";
 import googleReviews from "@/data/google-reviews.json";
 import SectionHeading from "@/components/SectionHeading";
 
 const benefits = [
   {
-    title: "Plus de Puissance",
-    description: "Jusqu'à +40% de puissance et +45% de couple selon votre véhicule",
-    icon: Zap,
-  },
-  {
-    title: "Économies de Carburant",
-    description: "Réduction de consommation jusqu'à 20% grâce à une optimisation avancée",
-    icon: Euro,
-  },
-  {
-    title: "Meilleure Réactivité",
-    description: "Accélérations franches et reprises dynamiques pour plus de plaisir",
-    icon: Rocket,
+    title: "Intervention Rapide",
+    description: "Service en 2h chrono, directement chez vous ou au travail",
+    icon: Clock,
   },
   {
     title: "Fiabilité Garantie",
@@ -25,14 +15,24 @@ const benefits = [
     icon: Shield,
   },
   {
-    title: "Intervention Rapide",
-    description: "Service en 2h chrono, directement chez vous ou au travail",
-    icon: Clock,
-  },
-  {
     title: "Compatible E85",
     description: "Conversion bioéthanol pour diviser vos frais de carburant par 2",
     icon: Leaf,
+  },
+  {
+    title: "Solutions FAP, EGR et AdBlue",
+    description: "Une réponse aux pannes et à l'encrassement des systèmes antipollution",
+    icon: Droplet,
+  },
+  {
+    title: "Diagnostic Complet",
+    description: "Votre véhicule est contrôlé avant chaque intervention",
+    icon: ScanSearch,
+  },
+  {
+    title: "Retour à l'Origine",
+    description: "Le fichier d'origine est conservé et peut être remis à tout moment",
+    icon: Undo2,
   },
 ];
 
@@ -66,7 +66,7 @@ const Benefits = () => {
               Pourquoi choisir <span className="text-electric">Optimeca</span> ?
             </>
           }
-          intro="Des avantages concrets et mesurables pour votre véhicule"
+          intro="Un service de proximité, du diagnostic à l'essai sur route"
         />
 
         {/* Liste de spécifications, pas une grille de cartes */}
