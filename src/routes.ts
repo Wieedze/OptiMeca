@@ -25,7 +25,7 @@ const localBusiness = {
   "@id": BUSINESS_ID,
   name: BUSINESS.name,
   description:
-    "Spécialiste de la reprogrammation moteur à domicile, basé à Rabastens (Tarn) : Stage 1, Stage 2, conversion E85, solutions FAP/EGR/AdBlue, anti-démarrage, poids lourds et tracteurs. Intervient dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31).",
+    "Spécialiste de la reprogrammation moteur à domicile, basé à Rabastens (Tarn) : Stage 1, Stage 2, conversion E85, solutions FAP/EGR/AdBlue, anti-démarrage. Intervient dans le Tarn (81), le Tarn-et-Garonne (82) et la Haute-Garonne (31).",
   url: `${SITE_URL}/`,
   telephone: BUSINESS.phoneE164,
   email: BUSINESS.email,
@@ -65,7 +65,9 @@ const localBusiness = {
       return {
         "@type": "Offer",
         itemOffered: { "@type": "Service", name: s.title, description: s.description },
-        ...(price ? { price, priceCurrency: "EUR" } : {}),
+        ...(price && /partir/i.test(s.price)
+          ? { priceSpecification: { "@type": "PriceSpecification", minPrice: price, priceCurrency: "EUR" } }
+          : price ? { price, priceCurrency: "EUR" } : {}),
       };
     }),
   },
@@ -104,7 +106,7 @@ const webPage = (path: string, title: string, description: string) => ({
 const home: RouteMeta = {
   path: "/",
   title: "Reprogrammation moteur à domicile Tarn & Toulouse | Optimeca",
-  description: `Optimeca, reprogrammation moteur à domicile dans le Tarn, le Tarn-et-Garonne et à Toulouse : Stage 1/2, conversion E85, FAP/EGR, AdBlue, poids lourds, tracteurs. Avis Google 5/5. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
+  description: `Optimeca, reprogrammation moteur à domicile dans le Tarn, le Tarn-et-Garonne et à Toulouse : Stage 1/2, conversion E85, FAP/EGR, AdBlue. Avis Google 5/5. Devis gratuit : ${BUSINESS.phoneDisplay}.`,
   jsonLd: [],
 };
 home.jsonLd = [
