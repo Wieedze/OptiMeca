@@ -2,7 +2,7 @@ import { Star, MapPin, Phone, Wrench } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BUSINESS, PHONE_HREF } from "@/data/business";
 import googleReviews from "@/data/google-reviews.json";
-import heroImg from "../assets/images/realisations/domicile-voiture.jpg";
+import heroImg from "../assets/images/realisations/reprogrammation-ecu-atelier.png";
 
 type HeroProps = {
   /** Titre H1 (mot-clé principal de la page) */
@@ -47,11 +47,11 @@ const Hero = ({
 
         <img
           src={heroImg}
-          alt="Intervention Optimeca à domicile : Nissan Juke blanche portière ouverte, garée devant une maison"
-          width={1050}
-          height={1400}
+          alt="Technicien Optimeca reprogrammant un calculateur ECU dans un atelier, devant une BMW au capot ouvert"
+          width={1536}
+          height={1024}
           fetchPriority="high"
-          className="chamfer w-full aspect-[4/3] lg:aspect-square object-cover object-[center_45%] lg:object-[center_30%] lg:col-span-5"
+          className="chamfer w-full aspect-[3/2] object-cover lg:col-span-5"
         />
       </div>
 
