@@ -7,7 +7,7 @@ export const BUSINESS = {
   name: "Optimeca",
   phoneDisplay: "06 89 40 79 88",
   phoneE164: "+33689407988",
-  email: "Optimeca31@hotmail.com",
+  email: "contact@optimeca.net",
   street: "4 place de la Matte",
   postalCode: "81800",
   city: "Rabastens",
