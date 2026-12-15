@@ -3,28 +3,6 @@ import { Zap, Gauge, Fuel, Shield, Droplet, KeyRound } from "lucide-react";
 // Prix affichés sur le site et repris dans les données structurées (schema.org).
 export const services = [
   {
-    icon: Zap,
-    title: "Stage 1",
-    description: "Reprogrammation optimisée sans modification mécanique. Augmentation significative de puissance et de couple.",
-    gain: "Stage",
-    price: "À partir de 350€",
-    details: {
-      avantages: ["Gain de puissance significatif", "Meilleur couple moteur", "Pas de modification mécanique", "Fichier d'origine conservé"],
-      processus: ["Diagnostic initial du véhicule", "Extraction du fichier d'origine", "Optimisation personnalisée", "Flash du nouveau fichier", "Test sur route"]
-    }
-  },
-  {
-    icon: Gauge,
-    title: "Stage 2",
-    description: "Performance maximale avec admission et échappement sport. Pour une conduite sportive ultime.",
-    gain: "Stage",
-    price: "À partir de 350€",
-    details: {
-      avantages: ["Performance maximale", "Conduite sportive optimale", "Hardware adapté requis", "Reprise exceptionnelle"],
-      processus: ["Diagnostic complet", "Vérification des hardwares", "Optimisation avancée", "Flash et calibration", "Test dynamique"]
-    }
-  },
-  {
     icon: Fuel,
     title: "Conversion E85",
     description: "Passez au bioéthanol et économisez jusqu'à 50% à la pompe tout en gagnant en performances.",
@@ -66,6 +44,28 @@ export const services = [
     details: {
       avantages: ["Plus de remplissage AdBlue", "Économie sur l'entretien", "Fini les pannes liées à l'AdBlue", "Performance préservée"],
       processus: ["Diagnostic système SCR", "Désactivation logicielle AdBlue", "Reprogrammation calculateur", "Effacement codes défauts", "Test et validation"]
+    }
+  },
+  {
+    icon: Zap,
+    title: "Stage 1",
+    description: "Reprogrammation optimisée sans modification mécanique. Augmentation significative de puissance et de couple.",
+    gain: "Stage",
+    price: "À partir de 350€",
+    details: {
+      avantages: ["Gain de puissance significatif", "Meilleur couple moteur", "Pas de modification mécanique", "Fichier d'origine conservé"],
+      processus: ["Diagnostic initial du véhicule", "Extraction du fichier d'origine", "Optimisation personnalisée", "Flash du nouveau fichier", "Test sur route"]
+    }
+  },
+  {
+    icon: Gauge,
+    title: "Stage 2",
+    description: "Performance maximale avec admission et échappement sport. Pour une conduite sportive ultime.",
+    gain: "Stage",
+    price: "À partir de 350€",
+    details: {
+      avantages: ["Performance maximale", "Conduite sportive optimale", "Hardware adapté requis", "Reprise exceptionnelle"],
+      processus: ["Diagnostic complet", "Vérification des hardwares", "Optimisation avancée", "Flash et calibration", "Test dynamique"]
     }
   },
 ];

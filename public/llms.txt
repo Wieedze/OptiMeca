@@ -14,12 +14,12 @@
 
 ## Services et tarifs
 
-- Reprogrammation Stage 1 (sans modification mécanique) : à partir de 350 €
-- Reprogrammation Stage 2 (avec pièces adaptées) : à partir de 350 €
 - Conversion E85 / bioéthanol : 350 €
 - Solution FAP / EGR : 150 €
 - Solution AdBlue : 250 €
 - Désactivation anti-démarrage : 250 €
+- Reprogrammation Stage 1 (sans modification mécanique) : à partir de 350 €
+- Reprogrammation Stage 2 (avec pièces adaptées) : à partir de 350 €
 - Mécanique à domicile (révision, vidange, freins, batterie, démarreur, alternateur, diagnostic électronique) : sur devis
 - Diagnostic complet : 60 €
 - Le fichier d'origine du calculateur est conservé : retour à l'origine possible
