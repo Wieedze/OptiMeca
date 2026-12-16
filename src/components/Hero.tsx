@@ -2,7 +2,7 @@ import { Star, MapPin, Phone, Wrench } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BUSINESS, PHONE_HREF } from "@/data/business";
 import googleReviews from "@/data/google-reviews.json";
-import heroImg from "../assets/images/realisations/reprogrammation-ecu-atelier.png";
+import heroImg from "../assets/images/realisations/reprogrammation-ecu-atelier.webp";
 
 type HeroProps = {
   /** Titre H1 (mot-clé principal de la page) */
