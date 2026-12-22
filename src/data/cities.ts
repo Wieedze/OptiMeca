@@ -85,7 +85,7 @@ export const cityPages: CityPage[] = [
       "Basé à Rabastens, Optimeca se déplace chez vous dans tout le Tarn et le Tarn-et-Garonne : Stage 1, Stage 2, conversion E85, FAP/EGR, AdBlue.",
     introTitle: "Le spécialiste reprog du Tarn qui vient à vous",
     intro: [
-      "Basé à Rabastens (81800), Optimeca intervient à domicile ou au travail dans tout le Tarn : Gaillac, Lavaur, Lisle-sur-Tarn, Saint-Sulpice-la-Pointe, Graulhet, Albi, et jusqu'au Tarn-et-Garonne.",
+      "Basé à Rabastens, Optimeca intervient à domicile ou au travail dans tout le Tarn : Gaillac, Lavaur, Lisle-sur-Tarn, Saint-Sulpice-la-Pointe, Graulhet, Albi, et jusqu'au Tarn-et-Garonne.",
       "Optimeca propose la reprogrammation Stage 1 et Stage 2, la conversion E85 (bioéthanol), les solutions FAP, EGR et AdBlue, ainsi que la désactivation d'anti-démarrage. Chaque intervention démarre par un diagnostic complet.",
     ],
     communesTitle: "Secteurs desservis à domicile dans le Tarn et le Tarn-et-Garonne",
@@ -111,7 +111,7 @@ export const cityPages: CityPage[] = [
     faq: [
       {
         q: "Où faire reprogrammer sa voiture dans le Tarn ?",
-        a: `Optimeca, basé à ${BUSINESS.city} (81800), se déplace à domicile dans tout le Tarn et le Tarn-et-Garonne : Gaillac, Lavaur, Albi, Graulhet, Montauban et alentours. Devis gratuit au ${BUSINESS.phoneDisplay}.`,
+        a: `Optimeca, basé à ${BUSINESS.city}, se déplace à domicile dans tout le Tarn et le Tarn-et-Garonne : Gaillac, Lavaur, Albi, Graulhet, Montauban et alentours. Devis gratuit au ${BUSINESS.phoneDisplay}.`,
       },
       {
         q: "Faites-vous la conversion E85 dans le Tarn ?",
