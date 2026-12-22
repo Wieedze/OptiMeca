@@ -35,7 +35,7 @@ const LegalPage = () => (
         <p>
           {LEGAL.owner}, {LEGAL.status}, exerçant sous le nom commercial {LEGAL.tradeName}.
         </p>
-        <p>Adresse : {ADDRESS_DISPLAY}, France</p>
+        <p>Ville : {ADDRESS_DISPLAY}</p>
         <p>SIRET : {LEGAL.siret}</p>
         <p>
           Téléphone : <a href={PHONE_HREF} className="text-fg hover:text-electric">{BUSINESS.phoneDisplay}</a> - Email :{" "}
