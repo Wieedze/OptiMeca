@@ -9,9 +9,9 @@ import { BUSINESS, ADDRESS_DISPLAY, PHONE_HREF } from "@/data/business";
 const contactInfo = [
   {
     icon: MapPin,
-    title: "Adresse",
+    title: "Ville",
     value: ADDRESS_DISPLAY,
-    href: "https://www.google.com/maps/search/?api=1&query=Optimeca+4+place+de+la+Matte+81800+Rabastens",
+    href: "https://www.google.com/maps/search/?api=1&query=Rabastens+Tarn+France",
   },
   {
     icon: Mail,
@@ -115,14 +115,14 @@ const Contact = () => {
 
             <div className="mt-10 border border-line">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5757.49594349575!2d1.7202390767235944!3d43.81958684165275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12ac29065cd93503%3A0x1b0d68f0ed99111a!2s4%20Pl.%20de%20la%20Matte%2C%2081800%20Rabastens!5e0!3m2!1sfr!2sfr!4v1766397054898!5m2!1sfr!2sfr"
+                src="https://www.google.com/maps?q=Rabastens+Tarn+France&z=12&output=embed"
                 width="100%"
                 height="260"
                 style={{ border: 0, filter: "grayscale(0.6) contrast(1.05)" }}
                 allowFullScreen={true}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Plan d'accès Optimeca à Rabastens"
+                title="Carte de Rabastens"
                 className="w-full h-56 md:h-64 block"
               />
             </div>
