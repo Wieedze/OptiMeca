@@ -34,13 +34,10 @@ const localBusiness = {
   priceRange: "€€",
   address: {
     "@type": "PostalAddress",
-    streetAddress: BUSINESS.street,
     addressLocality: BUSINESS.city,
-    postalCode: BUSINESS.postalCode,
     addressRegion: BUSINESS.region,
     addressCountry: "FR",
   },
-  geo: { "@type": "GeoCoordinates", latitude: BUSINESS.lat, longitude: BUSINESS.lng },
   openingHoursSpecification: [
     // Lun-Sam 9h-12h / 13h-18h (mêmes horaires qu'idGarages, à reporter sur la fiche Google)
     ...[
