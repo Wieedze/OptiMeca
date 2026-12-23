@@ -20,12 +20,12 @@ type Photo = {
   credit?: { author: string; uri: string | null };
 };
 
-// Vraies photos d'intervention Optimeca (plaques d'immatriculation recadrées hors champ, métadonnées retirées).
+// Vraies photos d'intervention Optimeca (plaques floutées, métadonnées et position GPS retirées).
 const ownPhotos: Photo[] = [
   {
     src: domicileImg,
     caption: "Sur place, chez le client",
-    alt: "Nissan Juke blanche portière ouverte, garée devant une maison, pendant une reprogrammation à domicile",
+    alt: "Mercedes grise capot ouvert avec ordinateur portable et matériel de diagnostic moteur",
   },
   {
     src: etabliImg,
