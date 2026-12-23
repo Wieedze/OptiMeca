@@ -55,9 +55,9 @@ const Expertise = () => {
           <figure className="md:col-span-7">
             <img
               src={expertImg}
-              alt="Expert en reprogrammation automobile"
+              alt="Guillaume en tenue Optimeca dans son atelier de reprogrammation automobile"
               loading="lazy"
-              className="chamfer w-full aspect-[4/3] object-cover"
+              className="chamfer w-full aspect-[4/5] object-cover object-top"
             />
             <figcaption className="mt-5 max-w-md">
               <h3 className="label text-2xl text-fg mb-1">Expertise de haut niveau</h3>
