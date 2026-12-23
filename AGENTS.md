@@ -39,7 +39,7 @@ React, Vite et Tailwind, pages pré-rendues en HTML au build, hébergement Cloud
 Après un changement, chercher l'ancienne valeur dans tout le dépôt (`git grep`) et la corriger partout.
 
 - **Prix et services** : `src/data/services.ts` alimente les cartes et les données lues par Google. Les mêmes prix sont écrits en toutes lettres dans `faq.ts`, `cities.ts`, `servicePages.ts`, `public/llms.txt` et, pour le diagnostic, `src/components/Services.tsx`.
-- **Téléphone, adresse, horaires** : `src/data/business.ts` alimente le site. Les horaires lus par Google sont à part, dans `src/routes.ts`. Copies à la main dans `index.html`, `public/llms.txt`, `public/carte-visite.html`, `public/optimeca.vcf` et `public/og-image.svg` ; `og-image.png` et `qr-code-contact.png` sont des images à régénérer. Ces informations doivent rester identiques à la fiche Google.
+- **Téléphone, adresse, horaires** : `src/data/business.ts` alimente le site. Les horaires lus par Google sont à part, dans `src/routes.ts`. Copies à la main dans `index.html`, `public/llms.txt`, `public/carte-visite.html`, `public/optimeca.vcf` et `public/og-image.svg` ; `og-image.png` et `qr-code-contact.png` sont des images à régénérer. Ces informations doivent rester identiques à la fiche Google. Le site n'affiche que la ville (Rabastens) ; l'adresse complète figure uniquement dans les mentions légales (`src/pages/LegalPage.tsx`), où la loi l'impose.
 - **Titre et description de l'accueil** : `src/routes.ts` et `index.html`.
 - **Pages villes et services** : une entrée dans `cities.ts` ou `servicePages.ts` crée la page, ses balises et sa ligne de sitemap.
 

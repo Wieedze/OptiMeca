@@ -1,6 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { BUSINESS, ADDRESS_DISPLAY, PHONE_HREF } from "@/data/business";
+import { BUSINESS, PHONE_HREF } from "@/data/business";
 
 // Mentions légales obligatoires (LCEN art. 6) + information RGPD du formulaire de contact.
 // Éditeur : registre SIRENE (recherche-entreprises.api.gouv.fr), entrepreneur individuel.
@@ -8,6 +8,8 @@ const LEGAL = {
   owner: "Guillaume Garcia",
   status: "Entrepreneur individuel (EI)",
   tradeName: "Optimeca",
+  // Adresse complète : obligatoire ici (LCEN), affichée nulle part ailleurs sur le site.
+  address: "4 place de la Matte, 81800 Rabastens, France",
   siret: "980 103 097 00039",
   host: "Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis - cloudflare.com",
 };
@@ -35,7 +37,7 @@ const LegalPage = () => (
         <p>
           {LEGAL.owner}, {LEGAL.status}, exerçant sous le nom commercial {LEGAL.tradeName}.
         </p>
-        <p>Ville : {ADDRESS_DISPLAY}</p>
+        <p>Adresse : {LEGAL.address}</p>
         <p>SIRET : {LEGAL.siret}</p>
         <p>
           Téléphone : <a href={PHONE_HREF} className="text-fg hover:text-electric">{BUSINESS.phoneDisplay}</a> - Email :{" "}
